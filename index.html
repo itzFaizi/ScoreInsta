@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScoreInsta - Multi-Sport Live Scores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+    <header class="navbar">
+        
+<a href="#" class="brand">
+    <img
+        src="assets/scoreinsta-logo.png"
+        alt="ScoreInsta Logo"
+        class="brand-logo"
+    >
+</a>
+        
+
+        
+<nav class="nav-links">
+    <a href="index.html" class="active">Home</a>
+    <a href="live-scores.html">Live Scores</a>
+    <a href="fixtures.html">Fixtures</a>
+    <a href="about.html">About</a>
+</nav>
+
+        <div class="nav-search">
+            <input type="search" id="searchInput"
+                   placeholder="⌕  Search teams or matches">
+        </div>
+
+        <div class="profile">F</div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <h1>Home — ScoreInsta</h1>
+            <p>All your favourite sports, with the match information you need at a glance.</p>
+        </section>
+
+        <section class="sports-section">
+
+    <div class="sports-heading">
+        <h3 class="section-label">EXPLORE SPORTS</h3>
+        <button class="show-all-btn active" id="showAllSports">
+            Show all
+        </button>
+    </div>
+
+    <div class="sports-grid">
+        <button class="sport-btn" data-sport="cricket">🏏 Cricket</button>
+        <button class="sport-btn" data-sport="football">⚽ Football</button>
+        <button class="sport-btn" data-sport="kabaddi">🤼 Kabaddi</button>
+        <button class="sport-btn" data-sport="basketball">🏀 Basketball</button>
+        <button class="sport-btn" data-sport="tennis">🎾 Tennis</button>
+        <button class="sport-btn" data-sport="badminton">🏸 Badminton</button>
+    </div>
+
+</section>
+        
+        <section class="matches-section" id="live">
+            <div class="section-heading">
+                <h2>LIVE NOW</h2>
+                <span class="live-indicator">● LIVE</span>
+            </div>
+
+            <div class="matches-grid" id="liveMatches"></div>
+        </section>
+
+        <section class="matches-section" id="upcoming">
+            <div class="section-heading">
+                <h2>UPCOMING MATCHES</h2>
+            </div>
+
+            <div class="matches-grid" id="upcomingMatches"></div>
+        </section>
+
+        <p class="demo-note">
+            Demo preview • Match information and scores shown are sample content.
+        </p>
+
+    </main>
+
+    <footer id="footer">
+        <p>© 2026 ScoreInsta. Multi-sport scores and match information in one place.</p>
+    </footer>
+
+    <div class="modal" id="matchModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal">&times;</button>
+            <div id="modalDetails"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

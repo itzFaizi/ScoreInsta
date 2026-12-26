@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Live Scores | ScoreInsta</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="live-scores.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="brand">
+            <img
+                src="assets/scoreinsta-logo.png"
+                alt="ScoreInsta Logo"
+                class="brand-logo"
+            >
+        </a>
+
+        
+<nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="live-scores.html" class="active">Live Scores</a>
+    <a href="fixtures.html">Fixtures</a>
+    <a href="about.html">About</a>
+</nav>
+
+
+        <div class="nav-search">
+            <input
+                type="search"
+                id="matchSearch"
+                placeholder="Search teams or matches"
+            >
+        </div>
+
+        <div class="profile">F</div>
+    </header>
+
+    <main class="live-container">
+
+        <section class="live-hero">
+            <div>
+                <span class="live-kicker">SCOREINSTA MATCH CENTRE</span>
+                <h1>Live Sports Scores</h1>
+                <p>Follow the action. Track every score. Stay updated.</p>
+            </div>
+
+            <div class="live-total">
+                <span class="live-dot"></span>
+                <strong id="liveCount">0</strong>
+                <span>Live Matches</span>
+            </div>
+        </section>
+
+        <section class="live-feature">
+            <div class="feature-heading">
+                <span>FEATURED MATCH OF THE DAY</span>
+                <span class="feature-live">● LIVE · DEMO</span>
+            </div>
+
+            <div class="featured-teams">
+                <div class="featured-team">
+                    <span class="team-symbol">🇮🇳</span>
+                    <h2>India</h2>
+                    <p>IND</p>
+                </div>
+
+                <div class="featured-score">
+                    <strong>156/3</strong>
+                    <span>VS</span>
+                    <strong>120/6</strong>
+                </div>
+
+                <div class="featured-team">
+                    <span class="team-symbol">🇦🇺</span>
+                    <h2>Australia</h2>
+                    <p>AUS</p>
+                </div>
+            </div>
+
+            <div class="feature-footer">
+                <span>🏏 International Cricket · 3rd ODI</span>
+                <span>India batting · 15.2 overs</span>
+            </div>
+        </section>
+
+        <section class="live-filters">
+            <div>
+                <h2>All Live Matches</h2>
+                <p>Browse ongoing matches across six sports.</p>
+            </div>
+
+            <div class="filter-buttons">
+                <button class="live-filter active" data-sport="all">All</button>
+                <button class="live-filter" data-sport="cricket">Cricket</button>
+                <button class="live-filter" data-sport="football">Football</button>
+                <button class="live-filter" data-sport="kabaddi">Kabaddi</button>
+                <button class="live-filter" data-sport="basketball">Basketball</button>
+                <button class="live-filter" data-sport="tennis">Tennis</button>
+                <button class="live-filter" data-sport="badminton">Badminton</button>
+            </div>
+        </section>
+
+        <section>
+            <div class="live-match-grid" id="liveMatchGrid"></div>
+        </section>
+
+        <p class="demo-disclaimer">
+            Demo preview — Scores and match details are illustrative sample data,
+            not verified live results.
+        </p>
+
+    </main>
+
+    <footer id="footer">
+        <p>© 2026 ScoreInsta. Multi-sport scores and match information in one place.</p>
+    </footer>
+
+    <script src="live-scores.js"></script>
+</body>
+</html>

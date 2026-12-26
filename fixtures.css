@@ -1,0 +1,286 @@
+
+/* SCOREINSTA - FIXTURES & RESULTS */
+
+.fixtures-container {
+    width: 92%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 45px 0 65px;
+}
+
+/* HERO SECTION */
+
+.fixtures-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.fixtures-kicker {
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.fixtures-hero h1 {
+    font-size: clamp(30px, 4vw, 42px);
+    margin: 12px 0;
+}
+
+.fixtures-hero p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.fixture-summary {
+    display: flex;
+    gap: 12px;
+}
+
+.fixture-summary div {
+    min-width: 115px;
+    padding: 16px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.fixture-summary strong {
+    color: var(--primary);
+    font-size: 25px;
+}
+
+.fixture-summary span {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* SPORT FILTERS */
+
+.fixture-controls {
+    margin-bottom: 38px;
+}
+
+.fixture-sports {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.fixture-filter {
+    padding: 11px 17px;
+    background: var(--surface);
+    color: var(--muted);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.fixture-filter:hover,
+.fixture-filter.active {
+    color: var(--primary);
+    background: #18372b;
+    border-color: var(--primary);
+}
+
+/* SECTION HEADINGS */
+
+.fixture-section {
+    margin-bottom: 42px;
+}
+
+.fixture-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.fixture-section-heading > div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.fixture-section-heading h2 {
+    font-size: 23px;
+}
+
+.section-indicator {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+}
+
+.upcoming-indicator {
+    background: #43d9a0;
+    box-shadow: 0 0 10px #43d9a0;
+}
+
+.completed-indicator {
+    background: #7c9cff;
+    box-shadow: 0 0 10px #7c9cff;
+}
+
+.section-count {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* FIXTURE GRID */
+
+.fixture-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.fixture-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 21px;
+    transition: 0.25s;
+}
+
+.fixture-card:hover {
+    border-color: var(--primary);
+    transform: translateY(-3px);
+}
+
+.fixture-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.fixture-sport-name {
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.fixture-status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+.status-upcoming {
+    background: #18372b;
+    color: #43d9a0;
+}
+
+.status-completed {
+    background: #202d49;
+    color: #91aaff;
+}
+
+/* TEAMS AND SCORES */
+
+.fixture-teams {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.fixture-score {
+    font-size: 23px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.fixture-card-info {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.fixture-card-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border-top: 1px solid var(--border);
+    margin-top: 17px;
+    padding-top: 14px;
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.fixture-date {
+    color: var(--muted);
+    font-weight: 500;
+}
+
+.fixture-empty {
+    grid-column: 1 / -1;
+    padding: 25px;
+    text-align: center;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    color: var(--muted);
+}
+
+/* DISCLAIMER */
+
+.fixture-disclaimer {
+    margin-top: 30px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .fixture-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .fixtures-container {
+        padding-top: 30px;
+    }
+
+    .fixtures-hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .fixture-summary {
+        width: 100%;
+    }
+
+    .fixture-summary div {
+        flex: 1;
+    }
+
+    .fixture-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fixture-section-heading h2 {
+        font-size: 19px;
+    }
+
+    .fixture-card-bottom {
+        flex-wrap: wrap;
+    }
+}

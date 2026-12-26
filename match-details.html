@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Match Details | ScoreInsta</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="match-details.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="brand">
+            <img
+                src="assets/scoreinsta-logo.png"
+                alt="ScoreInsta Logo"
+                class="brand-logo"
+            >
+        </a>
+
+        
+<nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="live-scores.html">Live Scores</a>
+    <a href="fixtures.html">Fixtures</a>
+    <a href="about.html">About</a>
+</nav>
+
+
+        <div class="nav-search">
+            <input
+                type="search"
+                placeholder="Search teams or matches"
+            >
+        </div>
+
+        <div class="profile">F</div>
+
+    </header>
+
+
+    <main class="match-details-container">
+
+        <!-- BACK LINK -->
+
+        <a href="javascript:history.back()" class="back-link">
+            ← Back to matches
+        </a>
+
+
+        <!-- MATCH HEADER -->
+
+        <section class="match-detail-hero">
+
+            <div class="match-detail-top">
+                <span id="detailSport">CRICKET</span>
+                <span class="detail-demo-status" id="detailDemoStatus">● DEMO MATCH</span>
+            </div>
+
+            <p class="detail-tournament" id="detailTournament">
+                International Cricket
+            </p>
+
+            <h1 id="detailTitle">India vs Australia</h1>
+
+            <p class="detail-subtitle" id="detailSubtitle">
+                Match information and score summary
+            </p>
+
+
+            <!-- SCOREBOARD -->
+
+            <div class="detail-scoreboard">
+
+                <div class="detail-team">
+                    <span class="detail-flag" id="team1Flag">🇮🇳</span>
+                    <h2 id="team1Name">India</h2>
+                    <span id="team1Short">IND</span>
+                    <strong id="team1Score">156/3</strong>
+                </div>
+
+                <div class="detail-versus">
+                    <span>VS</span>
+                </div>
+
+                <div class="detail-team">
+                    <span class="detail-flag" id="team2Flag">🇦🇺</span>
+                    <h2 id="team2Name">Australia</h2>
+                    <span id="team2Short">AUS</span>
+                    <strong id="team2Score">120/6</strong>
+                </div>
+
+            </div>
+
+
+            <div class="detail-match-info">
+                <span id="detailDate">28 December 2026</span>
+                <span id="detailVenue">International Stadium</span>
+                <span id="detailStatus">Sample match information</span>
+            </div>
+
+        </section>
+
+
+        <!-- MATCH INFORMATION -->
+
+        <section class="detail-content-grid">
+
+            <div class="detail-main-card">
+
+                <div class="detail-section-heading">
+                    <h2>Match Overview</h2>
+                    <span>SUMMARY</span>
+                </div>
+
+                <p id="detailDescription">
+                    Match information and performance summary will appear here.
+                </p>
+
+            </div>
+
+
+            <div class="detail-side-card">
+
+                <h2>Match Information</h2>
+
+                <div class="detail-info-row">
+                    <span>Sport</span>
+                    <strong id="infoSport">Cricket</strong>
+                </div>
+
+                <div class="detail-info-row">
+                    <span>Tournament</span>
+                    <strong id="infoTournament">International Cricket</strong>
+                </div>
+
+                <div class="detail-info-row">
+                    <span>Date</span>
+                    <strong id="infoDate">28 Dec 2026</strong>
+                </div>
+
+                <div class="detail-info-row">
+                    <span>Venue</span>
+                    <strong id="infoVenue">International Stadium</strong>
+                </div>
+
+                <div class="detail-info-row">
+                    <span>Status</span>
+                    <strong id="infoStatus">Demo</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <p class="detail-disclaimer">
+            Demo preview — Scores and match information are illustrative sample data,
+            not verified live results.
+        </p>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer id="footer">
+        <p>
+            © 2026 ScoreInsta. Multi-sport scores and match information in one place.
+        </p>
+    </footer>
+
+
+    <script src="./match-details.js?v=2"></script>
+
+</body>
+</html>

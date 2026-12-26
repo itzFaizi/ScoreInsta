@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fixtures & Results | ScoreInsta</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="fixtures.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a href="index.html" class="brand">
+            <img
+                src="assets/scoreinsta-logo.png"
+                alt="ScoreInsta Logo"
+                class="brand-logo"
+            >
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="live-scores.html">Live Scores</a>
+            <a href="fixtures.html" class="active">Fixtures</a>
+            <a href="about.html">About</a>
+        </nav>
+
+        <div class="nav-search">
+            <input
+                type="search"
+                id="fixtureSearch"
+                placeholder="Search teams or matches"
+            >
+        </div>
+
+        <div class="profile">F</div>
+
+    </header>
+
+
+    <main class="fixtures-container">
+
+        <!-- PAGE INTRO -->
+
+        <section class="fixtures-hero">
+
+            <div>
+                <span class="fixtures-kicker">
+                    SCOREINSTA MATCH SCHEDULE
+                </span>
+
+                <h1>Fixtures & Results</h1>
+
+                <p>
+                    Explore upcoming matches and revisit completed games.
+                </p>
+            </div>
+
+            <div class="fixture-summary">
+                <div>
+                    <strong id="upcomingCount">0</strong>
+                    <span>Upcoming</span>
+                </div>
+
+                <div>
+                    <strong id="completedCount">0</strong>
+                    <span>Completed</span>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- SPORT FILTERS -->
+
+        <section class="fixture-controls">
+
+            <div class="fixture-sports">
+                <button class="fixture-filter active" data-sport="all">
+                    All Sports
+                </button>
+
+                <button class="fixture-filter" data-sport="cricket">
+                    Cricket
+                </button>
+
+                <button class="fixture-filter" data-sport="football">
+                    Football
+                </button>
+
+                <button class="fixture-filter" data-sport="kabaddi">
+                    Kabaddi
+                </button>
+
+                <button class="fixture-filter" data-sport="basketball">
+                    Basketball
+                </button>
+
+                <button class="fixture-filter" data-sport="tennis">
+                    Tennis
+                </button>
+
+                <button class="fixture-filter" data-sport="badminton">
+                    Badminton
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- UPCOMING MATCHES -->
+
+        <section class="fixture-section">
+
+            <div class="fixture-section-heading">
+                <div>
+                    <span class="section-indicator upcoming-indicator"></span>
+                    <h2>Upcoming Matches</h2>
+                </div>
+
+                <span class="section-count" id="upcomingLabel">
+                    0 Matches
+                </span>
+            </div>
+
+            <div class="fixture-grid" id="upcomingGrid"></div>
+
+        </section>
+
+
+        <!-- COMPLETED MATCHES -->
+
+        <section class="fixture-section">
+
+            <div class="fixture-section-heading">
+                <div>
+                    <span class="section-indicator completed-indicator"></span>
+                    <h2>Recent Results</h2>
+                </div>
+
+                <span class="section-count" id="completedLabel">
+                    0 Matches
+                </span>
+            </div>
+
+            <div class="fixture-grid" id="completedGrid"></div>
+
+        </section>
+
+
+        <p class="fixture-disclaimer">
+            Demo preview — Match schedules, dates and results are illustrative sample data.
+        </p>
+
+    </main>
+
+
+    <footer id="footer">
+        <p>
+            © 2026 ScoreInsta. Multi-sport scores and match information in one place.
+        </p>
+    </footer>
+
+
+    <script src="fixtures.js"></script>
+
+</body>
+</html>
